@@ -10,6 +10,16 @@ New here? The 5 steps on one page (also in the zip: **Quick Start.html**).
 
 ![Agimat Studio Quick Start: unzip and open, paste your code, connect, open the Live Monitor, put it on your stream](quick-start.png)
 
+## What's new in 0.3.0
+- 🧭 **Overlays & Controls has a side column**: the tabs run down the left and stay put while you scroll; in Meld's side
+  panel they turn into a row of icons on top. Every box is in the tab that fits it: ⚡ Alerts pop up, 🎯 Goals fill up,
+  💬 Chat, ⌨️ You (keys, mouse, controller, wins), 🏆 Tops. Your links stay the same.
+- 🎮 **PlayStation controllers work right away** (PS4, PS5; USB or Bluetooth): no DS4Windows or DSX.
+- 🗂️ **Switch profiles at the top** of the Agimat window, or right-click the Amulet by the clock.
+- ⌨️ **Game keys your games feel**: held a moment, a failed key says so, ▶ Test counts down 3 seconds.
+- 🗣️ **Read chat aloud is sturdier**: the voice goes first; if a comment is still skipped, `health-log.txt` says why.
+- 🎉 Confetti is gone (nobody used it). Added its layer to Meld or OBS? Remove it.
+
 ## What's new in 0.2.20
 - 🪬 **Agimat keeps running by the clock**: press X and it stays by the clock (bottom right), like Discord. Click the
   Amulet to bring it back; right-click it for the chat window, setup, Read chat aloud, Auto-Keys, Stop and Quit.
